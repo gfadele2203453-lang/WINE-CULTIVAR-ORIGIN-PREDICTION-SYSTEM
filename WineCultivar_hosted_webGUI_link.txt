@@ -1,0 +1,29 @@
+============================================================
+WINE CULTIVAR ORIGIN PREDICTION SYSTEM
+CSC415 Holiday Assignment - Project 6
+============================================================
+
+Student Information:
+--------------------
+Name: FADELE OYEBIMPE
+Matric Number: 22CD032141
+
+Technical Details:
+------------------
+Machine Learning Algorithm: Random Forest Classifier
+Model Persistence Method: Joblib (.pkl format)
+Web Framework: Flask
+Features Used (6 selected): 
+  1. alcohol
+  2. malic_acid
+  3. flavanoids
+  4. color_intensity
+  5. hue
+  6. proline
+
+Deployment Information:
+-----------------------
+Live URL: https://winecultivarprediction.onrender.com
+GitHub Repository: https://github.com/Adesmith001/WineCultivarPrediction
+
+============================================================
